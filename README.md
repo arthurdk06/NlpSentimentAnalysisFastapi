@@ -20,13 +20,9 @@ python -m pytest tests/ -v
 python -m uvicorn app.main:app --reload
 ```
 
-<<<<<<< HEAD
-Then, to run the application logic: http://127.0.0.1:8000/docs
-
 ## Tests
 =======
 > **Note:** Use `python -m uvicorn` rather than `uvicorn` directly to ensure the server and its reload subprocess both use the virtual environment's Python interpreter.
->>>>>>> ea3110c7f04b23741552c46ca52c37086910f1dd
 
 Then visit: http://127.0.0.1:8000/docs for the interactive API documentation.
 
